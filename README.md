@@ -102,7 +102,7 @@ newsroom alerts — polling is structurally too slow.
     TikTok live end follow once confirmed). YouTube from $150/month for 5 channels,
     TikTok from $200/month for 5 creators, Binance Square from $300/month for 5 accounts.
   - News: full-text articles from 21 outlets (plans choose up to 15), sub-second from
-    the moment the outlet publishes, $350/month.
+    the moment the article is publicly available, $350/month.
   - FOMO: within seconds, from $79/month.
 
   The WebSocket is included on X, Instagram and FOMO and a paid add-on on the other
