@@ -141,7 +141,9 @@ Real, runnable WebSocket consumer examples (Node + Python):
 - [1322-client](https://github.com/1322monitors/1322-client) — unified TypeScript/JavaScript client (npm)
 - [1322-python](https://github.com/1322monitors/1322-python) — unified async Python client (PyPI)
 - [1322-benchmark](https://github.com/1322monitors/1322-benchmark) — vendor-neutral latency measurement CLI
-- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) — the delivery figures 1322 publishes, as JSON and CSV
+- [1322-signal-observatory](https://github.com/1322monitors/1322-signal-observatory) — zero-dependency Node and Python Twitter Snowflake latency verifiers plus published 1322 speed profiles (JSON/CSV)
+- [1322 Public Sandbox](https://1322.io/sandbox) (ours) — keyless 60s-delayed SSE and JSON stream across 8 live sources (`curl -N "https://1322.io/api/v1/sandbox/stream"`)
+- [1322 MCP & Agent Quickstart](https://1322.io/agents) (ours) — public read-only MCP server (`https://1322.io/mcp`, registered as `io.1322/docs`) for coding agents
 
 ## Techniques
 
@@ -158,7 +160,7 @@ Real, runnable WebSocket consumer examples (Node + Python):
 
 - [Crypto KOL tracking](https://1322.io/use-cases/crypto-kol-tracking)
 - [Trading bots & social alerts](https://1322.io/use-cases/trading-bot-social-alerts)
-- [Twitter API pricing](https://1322.io/blog/twitter-api-pricing)
+- [Twitter API pricing & 2026 cost calculator](https://1322.io/blog/twitter-api-pricing)
 
 ## Contributing
 
