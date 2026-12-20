@@ -101,7 +101,7 @@ newsroom alerts — polling is structurally too slow.
     posts: sub-second from the moment they go public or live (a YouTube deletion and a
     TikTok live end follow once confirmed). YouTube from $150/month for 5 channels,
     TikTok from $200/month for 5 creators, Binance Square from $300/month for 5 accounts.
-  - News: full-text articles from 21 outlets (plans choose up to 15), sub-second from
+  - News: full-text articles from 22 outlets (all included), sub-second from
     the moment the article is publicly available, $350/month.
   - FOMO: within seconds, from $79/month.
 
